@@ -1,0 +1,21 @@
+# Datasets
+animals-2/
+classifier_dataset/
+
+# Models and Weights
+*.pt
+models/
+
+# Logs and temporary files
+wandb/
+runs/
+outputs/
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+venv/
+env/
